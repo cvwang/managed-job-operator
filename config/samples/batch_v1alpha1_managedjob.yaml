@@ -1,0 +1,9 @@
+apiVersion: batch.example.com/v1alpha1
+kind: ManagedJob
+metadata:
+  labels:
+    app.kubernetes.io/name: managed-job-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: managedjob-sample
+spec:
+  # TODO(user): Add fields here
